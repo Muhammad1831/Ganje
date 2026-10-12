@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:ganje/src/settings/domain/entities/settings.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
-import '../domain/entities/settings.dart';
-import 'providers.dart';
 
+import 'providers.dart';
 part 'settings_notifier.g.dart';
 
 /// Holds the user settings (locale + theme mode).
@@ -19,14 +19,14 @@ class SettingsNotifier extends _$SettingsNotifier {
 
   /// Changes the app locale and persists the new settings.
   Future<void> setLocale(Locale locale) async {
-    final current = state.asData?.value;
+    final current = state.value;
     if (current == null) return;
     await _update(current.copyWith(locale: locale));
   }
 
   /// Changes the app theme mode and persists the new settings.
   Future<void> setThemeMode(ThemeMode themeMode) async {
-    final current = state.asData?.value;
+    final current = state.value;
     if (current == null) return;
     await _update(current.copyWith(themeMode: themeMode));
   }
