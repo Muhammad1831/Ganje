@@ -1,0 +1,51 @@
+{
+  "@@locale": "en",
+  "appTitle": "Ganje",
+  "@appTitle": {
+    "description": "The title of the application."
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title of the settings screen."
+  },
+  "languageLabel": "Language",
+  "@languageLabel": {
+    "description": "Label for the language setting."
+  },
+  "themeLabel": "Theme",
+  "@themeLabel": {
+    "description": "Label for the theme setting."
+  },
+  "greeting": "Welcome to Ganje!",
+  "@greeting": {
+    "description": "A sample greeting shown on the home screen."
+  },
+  "counterLabel": "You have pushed the button this many times:",
+  "@counterLabel": {
+    "description": "Label shown above the counter value on the home screen."
+  },
+  "incrementTooltip": "Increment",
+  "@incrementTooltip": {
+    "description": "Tooltip of the increment button."
+  },
+  "languagePersian": "Persian",
+  "@languagePersian": {
+    "description": "Name of the Persian language."
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "Name of the English language."
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "Name of the light theme option."
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "Name of the dark theme option."
+  },
+  "themeSystem": "System",
+  "@themeSystem": {
+    "description": "Name of the system theme option."
+  }
+}

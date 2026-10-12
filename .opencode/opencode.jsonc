@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // The planner is the default agent: it receives requirements and drives the team.
+  "default_agent": "planner",
+}

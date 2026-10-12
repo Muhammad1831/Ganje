@@ -1,0 +1,15 @@
+{
+  "@@locale": "fa",
+  "appTitle": "گنجه",
+  "settingsTitle": "تنظیمات",
+  "languageLabel": "زبان",
+  "themeLabel": "تم",
+  "greeting": "به گنجه خوش آمدید!",
+  "counterLabel": "تعداد دفعاتی که دکمه را فشرده‌اید:",
+  "incrementTooltip": "افزایش",
+  "languagePersian": "فارسی",
+  "languageEnglish": "انگلیسی",
+  "themeLight": "روشن",
+  "themeDark": "تاریک",
+  "themeSystem": "سیستم"
+}
